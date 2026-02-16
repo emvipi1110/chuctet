@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Năm Mới</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="fireworks"></canvas>
+
+    <audio id="bg-music" loop>
+        <source src="nhac-tet.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div id="splash-screen">
+        <div class="splash-content">
+            <h1 class="splash-title">Chúc Mừng Năm Mới 2026</h1>
+            <div class="photo-frame">
+                <img src="class_photo.jpg" alt="Ảnh Tập Thể Lớp" id="class-photo">
+            </div>
+            <div class="button-group">
+                <button id="agree-btn" class="action-btn primary">🧧 Hái Lộc Ngay</button>
+                <button id="refuse-btn" class="action-btn secondary">Thôi bận lắm 🙅‍♂️</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container hidden" id="main-container">
+        <h1 class="greeting">Xuân Vạn Sự Như Ý</h1>
+        <!-- Nút bật nhạc đã được ẩn vì sẽ tự bật khi click vào màn hình chào -->
+        <button id="start-btn" class="start-btn hidden">🎵 Bật Nhạc Xuân 🎵</button>
+
+        <div class="tree-container">
+            <img src="ochna_tree.png" alt="Cây Mai" class="tree">
+
+            <!-- 8 Bao lì xì -->
+            <div class="envelope envelope-1" data-id="1">
+                <div class="lucky-symbol">Lộc</div>
+            </div>
+            <div class="envelope envelope-2" data-id="2">
+                <div class="lucky-symbol">Tài</div>
+            </div>
+            <div class="envelope envelope-3" data-id="3">
+                <div class="lucky-symbol">Phúc</div>
+            </div>
+            <div class="envelope envelope-4" data-id="4">
+                <div class="lucky-symbol">Thọ</div>
+            </div>
+            <div class="envelope envelope-5" data-id="5">
+                <div class="lucky-symbol">An</div>
+            </div>
+            <div class="envelope envelope-6" data-id="6">
+                <div class="lucky-symbol">Khang</div>
+            </div>
+            <div class="envelope envelope-7" data-id="7">
+                <div class="lucky-symbol">Vinh</div>
+            </div>
+            <div class="envelope envelope-8" data-id="8">
+                <div class="lucky-symbol">Hoa</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Lời Chúc -->
+    <div id="wish-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🎉 Lì Xì Trao Tay 🎉</h2>
+            <p id="wish-text">Lời chúc sẽ hiện ở đây...</p>
+            <div class="decoration">🌸🧨🌸</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
